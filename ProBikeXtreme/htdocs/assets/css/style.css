@@ -1,0 +1,61 @@
+.form-container {
+    background-color: rgb(167, 227, 55);
+    color: white;
+    border-radius: 8px; 
+    padding: 20px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); 
+}
+
+.form-container:hover{
+
+
+}
+
+.text-form-container {
+    color: rgb(167, 227, 55); 
+    text-decoration: none; 
+}
+.form-container-dark {
+    color: rgb(33, 37, 41); 
+    text-decoration: none; 
+}
+.form-container-dark:hover{
+    background-color: rgb(33, 37, 41);
+    color: white
+
+}
+
+.btn-first-color{
+    background-color: rgb(167, 227, 55);
+    color: rgb(33, 37, 41);
+}
+
+.btn-first-color:hover{
+    background-color: rgb(167, 227, 55);
+    color: rgb(33, 37, 41);
+    transform: scale(1.1); 
+    transition: transform 0.2s;
+}
+.btn-second-color{
+    background-color: rgb(33, 37, 41);
+    color: rgb(167, 227, 55);
+}
+
+.btn-second-color:hover{
+     background-color: rgb(33, 37, 41);
+    color: rgb(167, 227, 55);
+    transform: scale(1.1); 
+    transition: transform 0.2s; 
+}
+
+.text-form-container-dark{   
+    color: rgb(33, 37, 41); 
+    text-decoration: none; 
+}
+
+.text-form-container:hover {
+    color: rgb(140, 190, 45); 
+}
+.text-form-container:hover {
+    color: rgb(33, 37, 41); 
+}
